@@ -1,0 +1,32 @@
+<div class="container">
+  <h2>Listado de transacciones</h2>
+  <button (click)="logout()">Logout</button>
+
+  <div *ngIf="loading">Cargando...</div>
+  <div *ngIf="error">{{ error }}</div>
+
+  <table *ngIf="!loading && transactions.length" border="1" cellpadding="6" cellspacing="0" style="width:100%; margin-top:10px;">
+    <thead>
+      <tr>
+        <th>Divisa</th>
+        <th>Monto</th>
+        <th>Descripción</th>
+        <th>Nombre</th>
+        <th>Tipo documento</th>
+        <th>Fecha</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let t of transactions">
+        <td>{{ t.currency }}</td>
+        <td>{{ t.amount }}</td>
+        <td>{{ t.description }}</td>
+        <td>{{ t.name }}</td>
+        <td>{{ t.documentType }}</td>
+        <td>{{ t.createdAt ? (t.createdAt | date:'medium') : '—' }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="!loading && !transactions.length">No hay transacciones.</div>
+</div>

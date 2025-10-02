@@ -1,0 +1,38 @@
+<div class="container">
+  <h2>Formulario de pago</h2>
+
+  <form [formGroup]="paymentForm" (ngSubmit)="onSubmit()">
+    <label>Divisa</label>
+    <select formControlName="currency">
+      <option value="COP">COP</option>
+      <option value="USD">USD</option>
+    </select>
+
+    <label>Monto</label>
+    <input type="number" formControlName="amount" step="0.01" />
+
+    <label>Descripción</label>
+    <input type="text" formControlName="description" />
+
+    <label>Nombre</label>
+    <input type="text" formControlName="name" />
+
+    <label>Tipo de documento</label>
+    <select formControlName="documentType">
+      <option value="Cédula">Cédula</option>
+      <option value="Pasaporte">Pasaporte</option>
+    </select>
+
+    <label>Número de tarjeta</label>
+    <input type="text" formControlName="cardNumber" placeholder="Sólo números" />
+
+    <label>Fecha de vencimiento (MM/AA)</label>
+    <input type="text" formControlName="expiryDate" placeholder="MM/YY" />
+
+    <label>CVV</label>
+    <input type="text" formControlName="cvv" />
+
+    <button type="submit" [disabled]="loading">Pagar</button>
+  </form>
+</div>
+<p>payment-form works!</p>

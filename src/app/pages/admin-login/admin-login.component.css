@@ -1,0 +1,5 @@
+.container { max-width: 360px; margin: 20px auto; }
+label { display:block; margin-top:8px; }
+input { width:100%; padding:6px; }
+button { margin-top:12px; }
+.error { color:red; margin-top:12px; }

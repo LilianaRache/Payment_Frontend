@@ -5,6 +5,7 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+ ng serve --proxy-config proxy.conf.json
 
 ## Code scaffolding
 
@@ -25,3 +26,13 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+
+## Run the Application
+
+To start the development server with backend proxy support, run:
+ng serve --proxy-config proxy.conf.json
+
+This command will start the Angular dev server on http://localhost:4200/ and proxy API requests to the backend running on http://localhost:8080/, as configured in proxy.conf.json.
+
+The application will automatically reload if you change any of the source files.

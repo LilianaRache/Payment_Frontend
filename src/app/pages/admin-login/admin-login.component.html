@@ -1,0 +1,10 @@
+<div class="container">
+  <h2>Admin Login</h2>
+  <form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+    <label>Usuario</label>
+    <input formControlName="username" />
+    <label>Contraseña</label>
+    <input type="password" formControlName="password" />
+    <button type="submit">Ingresar</button>
+  </form>
+</div>
