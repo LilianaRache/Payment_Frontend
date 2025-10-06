@@ -35,4 +35,10 @@ ng serve --proxy-config proxy.conf.json
 
 This command will start the Angular dev server on http://localhost:4200/ and proxy API requests to the backend running on http://localhost:8080/, as configured in proxy.conf.json.
 
+Administrator Login (Administrator Login Component):
+http://localhost:4200/admin/login
+
+Administrator List (Administrator List Component):
+http://localhost:4200/admin/list
+
 The application will automatically reload if you change any of the source files.
